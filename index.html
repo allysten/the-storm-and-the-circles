@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Storm and the Circles</title>
+    <meta name="description" content="An interactive, atmospheric journey about boundaries, safety, and the storm within.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Background Elements -->
+        <div class="storm-container" id="storm"></div>
+        <div class="circles-container">
+            <div id="inner-circle" class="circle"></div>
+            <div id="outer-circle" class="circle"></div>
+        </div>
+
+        <!-- Content Overlay -->
+        <main class="content-stage">
+            <header>
+                <h1 id="game-title">The Storm</h1>
+            </header>
+            
+            <section id="story-container">
+                <div id="text-area" class="narrative-text"></div>
+                <div id="choices-container" class="choices-area"></div>
+            </section>
+
+            <footer>
+                <div id="status-bar">
+                    <span id="current-state">Beyond the Circles</span>
+                </div>
+            </footer>
+        </main>
+        
+        <div id="vignette"></div>
+    </div>
+
+    <script src="narrative.js"></script>
+    <script src="engine.js"></script>
+</body>
+</html>
